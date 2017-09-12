@@ -27,5 +27,5 @@ Installing Kali to a USB stick allows a pentester to keep handy a suite of tools
 8. Hopefully by now its done. Flashing an image can take a long time.
 9. Remove the USB or SD card from your device.
 
-Next Steps: [Booting Kali]()
+Next Steps: [Booting Kali](https://github.com/DATDA/main/wiki/Booting-Kali)
 
