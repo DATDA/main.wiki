@@ -5,4 +5,4 @@
   * [Vault 7]()
   * [BBC Micro Bluetooth]()
 * [Tutorials]()
-	* [Installing Kali to USB]()
+	* [Installing Kali to USB](https://github.com/DATDA/main/wiki/Installing-Kali-to-USB)
