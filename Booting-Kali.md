@@ -7,4 +7,5 @@ If you need to do that, click [here.](https://github.com/DATDA/main/wiki/Install
 2. Insert USB or SD card containing an image for Kali.
 3. Power on your PC.
 4. Mash whatever buttons you need to get to your boot device screen. Usually the button needed will pop up when your bios does.
-5. Kali should begin booting.
+5. After Kali pops up, select live boot.
+6. Congrats! You're in!
