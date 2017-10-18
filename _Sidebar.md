@@ -5,6 +5,7 @@
   * [Vault 7]()
   * [BBC Micro Bluetooth]()
   * [DOS](https://github.com/DATDA/main/wiki/DOS)
+  * [Pentesting 101](https://github.com/DATDA/main/blob/master/presentations/pen_1.pdf)
 * [Tutorials]()
 	* [Installing Kali to USB](https://github.com/DATDA/main/wiki/Installing-Kali-to-USB)
 	* [Booting Kali](https://github.com/DATDA/main/wiki/Booting-Kali)
