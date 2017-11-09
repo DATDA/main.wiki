@@ -11,3 +11,5 @@
 	* [Booting Kali](./Booting-Kali)
 * [Certifications](./certifications)
 * [Roles and Responsibilities](./Club-Roles-and-Responsibilities)
+  * [Officer Duties]()
+    *[Presidential Duties](./Presidential-Duties)
