@@ -20,7 +20,7 @@
   * [Necessary Duties](./Club-Roles-and-Responsibilities)
     * [Website Admin](./Website-Admin)
     * [Chat Server Admin](./Chat-Server-Admin)
-    * [Physical Servers Admin]()
+    * [Physical Servers Admin](./Physical-Servers-Admin)
   * [Other Projects](./Club-Roles-and-Responsibilities)
     * [Made Safe In Wyoming - Liason]()
     * [Github Admin]()
