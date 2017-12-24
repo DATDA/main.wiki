@@ -18,7 +18,7 @@
     * [Treasurer Duties]()
     * [Fund-raiser Duties]()
   * [Necessary Duties](./Club-Roles-and-Responsibilities)
-    * [Website Admin]()
+    * [Website Admin](./Website-Admin)
     * [Chat Server Admin]()
     * [Physical Servers Admin]()
   * [Other Projects](./Club-Roles-and-Responsibilities)
