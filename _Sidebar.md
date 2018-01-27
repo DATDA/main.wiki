@@ -13,7 +13,7 @@
 * [Roles and Responsibilities](./Club-Roles-and-Responsibilities)
   * [Officer Duties](./Club-Roles-and-Responsibilities)
     * [Presidential Duties](./Presidential-Duties)
-    * [Vice-Presidential Duties]()
+    * [Vice-Presidential Duties](./Vice-President-Duties)
     * [Secretarial Duties]()
     * [Treasurer Duties]()
     * [Fund-raiser Duties]()
