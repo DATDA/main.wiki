@@ -16,7 +16,7 @@ The CEH certification is a very prestigious certification that requires industry
 - Hacking Web Servers - [KL]()
 - Hacking Web Apps - [KL]()
 - SQL Injection - [KL]()
-- Hacking Wireless Networks - [KL]()
+- Hacking Wireless Networks - [KL](), [RadioStar](https://github.com/DATDA/main/blob/master/presentations/RadioStar.pdf)
 - Hacking Mobile - [KL]()
 - IDS Evasion, firewalls, honeypots - [KL]()
 - Cloud Computing - [KL]()
