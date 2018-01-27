@@ -1,5 +1,16 @@
 # Presentations!
 Everyone loves them! Watching them, giving them, sleeping through them, etc... 
 This is how we generate most of the content for our meetings so if you think that we aren't covering anything cool, then make one! 
-## Rules
-Make/learn something cool and show it off!
+**Rules:** Make/learn something cool and show it off!
+
+## Wireless and Radio Talks
+* [Radio Star pt. 1](https://github.com/DATDA/main/blob/master/presentations/RadioStar.pdf) (aka How wireless communications work plus how to capture and replay)
+
+## Security News
+* [Vault 7]()
+
+## Pentesting
+* [Pentesting 101](https://github.com/DATDA/main/blob/master/presentations/pen_1.pdf)
+
+## Attacks
+* [DOS Attacks and Mitigation](https://github.com/DATDA/main/wiki/DOS)
