@@ -1,5 +1,3 @@
-# Certified Ethical Hacker
-
 The CEH certification is a very prestigious certification that requires industry experience but the topics covered are important throughout the field.
 
 ## Course Sections
