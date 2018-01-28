@@ -1,6 +1,6 @@
 # Navigate
-* [Home]()
-* [Getting Started]()
+* [Home](https://github.com/DATDA/main/wiki/)
+* [Getting Started](https://github.com/DATDA/main/wiki/)
 * [Presentations](https://github.com/DATDA/main/wiki/Presentations)
   * [Vault 7]()
   * [BBC Micro Bluetooth]()
