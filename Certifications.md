@@ -5,6 +5,6 @@ There are a lot of different certifications out there and a useful tool to plan 
 
 ## Links to Study Guides
 * [security+](./study_securityplus.md) *todo
-* [CEH](./study_ceh.md) *todo
+* [CEH](https://github.com/DATDA/main/wiki/Certified-Ethical-Hacker-Topics)
 
 And remember, if you are attending school then you are currently getting certified in its own way. Some say that a good portfolio of these certificates is just as good as one college degree (sometimes better). 
