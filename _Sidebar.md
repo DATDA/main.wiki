@@ -3,7 +3,7 @@
 * [Getting Started](https://github.com/DATDA/main/wiki/Getting-Started)
 * [Presentations](https://github.com/DATDA/main/wiki/Presentations)
   * [DOS](./DOS)
-  * [RadioStar](./RadioStar)
+  * [RadioStar](./Radio%20Star)
   * [Prexy's Proxies](./PrexyProxy)
   * [Vault 7]()
   * [BBC Micro Bluetooth]()
