@@ -8,10 +8,13 @@
   * [Vault 7]()
   * [BBC Micro Bluetooth]()
   * [Pentesting 101](https://github.com/DATDA/main/blob/master/presentations/pen_1.pdf)
-## Tutorials
-	* [Installing Kali to USB](./Installing-Kali-to-USB)
-	* [Booting Kali](./Booting-Kali)
+
+## [Tutorials]()
+  * [Installing Kali to USB](./Installing-Kali-to-USB)
+  * [Booting Kali](./Booting-Kali)
+
 ## [Certifications](./certifications)
+
 ## [Roles and Responsibilities](./Club-Roles-and-Responsibilities)
   * [Officer Duties](./Club-Roles-and-Responsibilities)
     * [Presidential Duties](./Presidential-Duties)
