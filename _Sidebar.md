@@ -4,7 +4,7 @@
 ## [Presentations](https://github.com/DATDA/main/wiki/Presentations)
   * [DOS](./DOS)
   * [Radio Star](./Radio%20Star)
-  * [Prexy's Proxies](./PrexyProxy)
+  * [Networking](./Networking)
   * [Vault 7]()
   * [BBC Micro Bluetooth]()
   * [Pentesting 101](https://github.com/DATDA/main/blob/master/presentations/pen_1.pdf)
