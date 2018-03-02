@@ -5,4 +5,4 @@ These talks are centered around wireless transmissions and radio waves. So if yo
 
 ## Radio Star Talks
 * [Radio Star pt. 1](./presentations/RadioStar.pdf)
-* Radio Star pt. 2 coming soon!
+* [Radio Star pt. 2 - Bluetooth](./presentations/RadioStar2-Blue.pdf)
