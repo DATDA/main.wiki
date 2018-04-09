@@ -16,6 +16,7 @@
 ## [Proposals](./Proposals)
   * [Member Educator Position](Proposal-for-the-Creation-of-a-Member-Educator-Position)
   * [Network Admin Position](https://github.com/DATDA/main/wiki/Proposal-for-the-creation-of-a-Network-Admin-position)
+  * [CTF Team Captain](https://github.com/DATDA/main/wiki/Proposal-for-the-creation-of-a-Capture-the-Flag-Team-Captain-position)
 ## [Certifications](./certifications)
 
 ## [Roles and Responsibilities](./Club-Roles-and-Responsibilities)
