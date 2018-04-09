@@ -7,7 +7,7 @@ Member Educators are used by a wide variety of organizations. Due to the nature 
 # Responsibilities
 
 * Determine the basic knowledge each member should have in order to contribute to events and presentations effectively (This does not mean that a member must possess this knowledge to be a member, but rather it will provide a reference point for members to see what point they are at as far as learning.)
-* Once a month interactive presentation designed to help develop skills
+* Once a month interactive presentation designed to help develop the basic skills of members
 * Maintain a repository of links, books, etc. to help members attain the aforementioned basic level of knowledge
 
 # Appointed or elected?
