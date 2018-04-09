@@ -1,0 +1,1 @@
+Have an idea for some change you'd like to see in the club? Add a page here so other members can read and evaluate.
