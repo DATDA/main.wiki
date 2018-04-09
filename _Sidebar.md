@@ -13,7 +13,7 @@
   * [Installing Kali to USB](./Installing-Kali-to-USB)
   * [Booting Kali](./Booting-Kali)
 
-## [Proposals]()
+## [Proposals](./Proposals)
 
 ## [Certifications](./certifications)
 
