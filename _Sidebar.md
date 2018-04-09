@@ -13,6 +13,8 @@
   * [Installing Kali to USB](./Installing-Kali-to-USB)
   * [Booting Kali](./Booting-Kali)
 
+## [Proposals]()
+
 ## [Certifications](./certifications)
 
 ## [Roles and Responsibilities](./Club-Roles-and-Responsibilities)
