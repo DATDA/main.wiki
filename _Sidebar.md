@@ -14,7 +14,7 @@
   * [Booting Kali](./Booting-Kali)
 
 ## [Proposals](./Proposals)
-
+  * [Member Educator Position](Proposal-for-the-Creation-of-a-Member-Educator-Position)
 ## [Certifications](./certifications)
 
 ## [Roles and Responsibilities](./Club-Roles-and-Responsibilities)
