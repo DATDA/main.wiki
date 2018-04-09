@@ -1,3 +1,7 @@
+Submitted by: Kip DeCastro
+
+# Introduction
+
 Due to the complicated nature of computer security and the fact that there are few traditional teaching resources on the subject, I propose that a Member Educator position should be added to our roster.
 
 # Rationale
