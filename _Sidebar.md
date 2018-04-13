@@ -26,7 +26,7 @@
     * [Secretarial Duties](./Secretarial-Duties)
     * [Treasurer Duties](./Treasurer-Duties)
     * [Fund-raiser Duties](./Fund-Raiser-Duties)
-    * [Recruitment Duties](./Recruitment-Officer-Duties)
+    * [Recruitment Duties](./Recruiting-Officer-Duties)
   * [Necessary Duties](./Club-Roles-and-Responsibilities)
     * [Website Admin](./Website-Admin)
     * [Chat Server Admin](./Chat-Server-Admin)
