@@ -8,6 +8,7 @@
   * [Security News](./Catalysts)
   * [BBC Micro Bluetooth]()
   * [Pentesting 101](https://github.com/DATDA/main/blob/master/presentations/pen_1.pdf)
+  * [WiFi Hacking with Aircrack and JohnTheRipper](https://github.com/DATDA/main/blob/master/presentations/WiFiHackingwithAircrackandJohnTheRipper.md)
 
 ## [Tutorials]()
   * [Installing Kali to USB](./Installing-Kali-to-USB)
