@@ -1,6 +1,8 @@
 # Navigate
 ## [Home](https://github.com/DATDA/main/wiki/)
 ## [Getting Started](https://github.com/DATDA/main/wiki/Getting-Started)
+  * [Getting the right software](https://github.com/DATDA/main/wiki/Getting-Started)
+  * [Getting the right mindset(culturally)](https://github.com/DATDA/main/wiki/culture)
 ## [Presentations](https://github.com/DATDA/main/wiki/Presentations)
   * [DOS](./DOS)
   * [Radio Star](./Radio%20Star)
