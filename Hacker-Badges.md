@@ -14,7 +14,8 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 |**n00b**|1 Badge|
 |**script_kiddie**|5 Badges|
 |**strong_amateur**|10 Badges|
-|**hacker**|20 Badges|
+|**hacker**|30 Badges|
+|**advanced_hacker**|50 Badges|
 |**master_hacker**|ALL THE BADGES|
 
 # Badges by Type
@@ -28,3 +29,23 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 |--|--|--|
 |Cracking RSA|Crack an RSA Key|@Nobody|
 |Cracking PGP|Crack a PGP key|@Nobody|
+#### OSINT
+|Badge|Task|Holders|
+|--|--|--|
+|Facebook|Find a target on FB|@Nobody|
+#### Forensics
+|Badge|Task|Holders|
+|--|--|--|
+|Deleted|Recover a 'Deleted' file|@Nobody|
+#### Reversing
+|Badge|Task|Holders|
+|--|--|--|
+|Hardcoded|Find a hard-coded password in a binary|@Nobody|
+#### Hardware
+|Badge|Task|Holders|
+|--|--|--|
+|Bit Flip|Unsolder, flip, and re-solder a component on a chip, successfully|@Nobody|
+#### Net
+|Badge|Task|Holders|
+|--|--|--|
+|Brute Force|Brute force an ssh login over the network|@Nobody|
