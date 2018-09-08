@@ -49,3 +49,9 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 |Badge|Task|Holders|
 |--|--|--|
 |Brute Force|Brute force an ssh login over the network|@Nobody|
+#### Lock Picking
+|Badge|Task|Holders|
+|--|--|--|
+|Master|Pick a MasterLock|@Nobody|
+|Kwikset|Pick a Kwikset|@Nobody|
+|Tubular|Pick a tubular lock|@Nobody|
