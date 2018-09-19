@@ -4,6 +4,8 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### Members complete 'tasks' to earn 'badges', and enough 'badges' get them to the next 'level.' 
 - We don't favor any badges over others, because all skills have their place.
 - Tasks are submitted and voted on by the club
+- Tasks should link to an explanation/how-to from DATDA, but if none-exists then from an external source. 
+- To first claim a brand-new badge, holders must create an explanation/how-to for the 'task' to link to.
 - Badges are tracked on this page here (meta)
 - Levels are tracked as 'roles' on the Discord
 - Levels are updated as more badges are added (or subtracted)
@@ -24,7 +26,7 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 |Badge|Task|Holders|
 |--|--|--|
 |Cracking WEP|Crack a WEP network|@Nobody|
-|Cracking WPA|Crack a WPA network|@Nobody|
+|Cracking WPA|[Crack a WPA network](https://github.com/DATDA/main/blob/master/presentations/WiFiHackingwithAircrackandJohnTheRipper.md)|@Nobody|
 |Bluetooth|Crack a Bluetooth pairing PIN|@Nobody|
 |Out of Thin Air|Sniff an unencrypted user/pass off public WiFi|@Nobody|
 #### Crypto
