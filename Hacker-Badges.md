@@ -1,11 +1,11 @@
 # Hax0r Badg3s!
 What's better than weekly meetings full of fun? A Ranking System for your l337 5ki11z!
 Our badge system is meant to encourage members to 'Level-up' their skills in many areas, teaching useful fundamentals while providing a path towards a fuller understanding of the Cyberz!
-#### Members complete 'tasks' to earn 'badges', and enough 'badges' get them to the next 'level.' 
-- We don't favor any badges over others, because all skills have their place.
+#### Members complete 'tasks' to earn 'badges', and enough 'badges' get them to the next 'level' 
+- We don't favor any badges over others, because all skills have their place
 - Tasks are submitted and voted on by the club
-- Tasks should link to an explanation/how-to from DATDA, but if none-exists then from an external source. 
-- To first claim a brand-new badge, holders must create an explanation/how-to for the 'task' to link to.
+- Tasks should link to an explanation/how-to from DATDA, but if none-exists then from an external source
+- To first claim a brand-new badge, future-holders must also create an explanation/how-to for the 'task' to link to
 - Badges are tracked on this page here (meta)
 - Levels are tracked as 'roles' on the Discord
 - Levels are updated as more badges are added (or subtracted)
