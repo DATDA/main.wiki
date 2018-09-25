@@ -10,7 +10,9 @@ Allyson Anderson (Allyson@uwyo.edu & EN????) manages our external access-list, a
 #### #2 DM the server admin on Discord (currently @bugg)
 In order to get connected to anything you'll need an account on our gateway server ([jump box](https://en.wikipedia.org/wiki/Jump_server)).<br>
 
-**Say:** *'Hi I'd like a user account on the gateway server. Here's the username I'd prefer to use [your super l33t hax0r username]'*
+**Say:** *'Hi I'd like a user account on the gateway server. Here's my UWyo username [your UWyo username]'*
+
+Then you get an email from (root)+datda.uwyo@gmail.com with your username:password!
 
 Keep in mind that:
 - The username may be publicly listed to aid in management
