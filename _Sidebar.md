@@ -5,6 +5,7 @@
   * [Getting the right mindset(culturally)](https://github.com/DATDA/main/wiki/culture)
   * [Getting the right skillz](https://github.com/DATDA/main/wiki/Hacker-Badges)
   * [Getting the right connections](https://github.com/DATDA/main/wiki/Getting-the-right-connections)
+  * [Getting the right targetz](https://github.com/DATDA/main/wiki/Getting-the-right-targets)
 
 ## [Presentations](https://github.com/DATDA/main/wiki/Presentations)
   * [DOS](./DOS)
