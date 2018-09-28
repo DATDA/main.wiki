@@ -10,6 +10,9 @@
 | 10.11.11.25 | Easy | [DVWA](http://www.dvwa.co.uk/) | admin:password |
 | 10.11.11.30 | Easy | [B2R - Lampiao](https://www.vulnhub.com/entry/lampiao-1,249/) | |
 | 10.11.11.31 | Easy | [B2R - Toppo:1](https://www.vulnhub.com/entry/toppo-1,245/) | |
+| 10.11.11.?? | Easy | [B2R - Android4:1](https://www.vulnhub.com/entry/android4-1,233/) | Currently broken |
+| 10.11.11.?? | Easy | [B2R - Temple of Doom:1](https://www.vulnhub.com/entry/temple-of-doom-1,243/) | Currently broken |
+| 10.11.11.33 | Easy | [B2R - Lin.Security:1](https://www.vulnhub.com/entry/linsecurity-1,244/) | |
 
 ### Don't Hack These:
 
