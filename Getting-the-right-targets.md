@@ -9,6 +9,7 @@
 | 10.11.11.5 | [OWASP Bricks](https://sechow.com/bricks/) | Currently broken |
 | 10.11.11.25 | [DVWA](http://www.dvwa.co.uk/) | admin:password |
 | 10.11.11.30 | [B2R - Lampiao](https://www.vulnhub.com/entry/lampiao-1,249/) | |
+| 10.11.11.31 | [B2R - Toppo:1](https://www.vulnhub.com/entry/toppo-1,245/) | |
 
 ### Don't Hack These:
 
