@@ -14,7 +14,7 @@
 | 10.11.11.?? | Easy | [B2R - Temple of Doom:1](https://www.vulnhub.com/entry/temple-of-doom-1,243/) | Currently broken |
 | 10.11.11.33 | Easy | [B2R - Lin.Security:1](https://www.vulnhub.com/entry/linsecurity-1,244/) | |
 | 10.11.11.?? | Medium | [B2R - Node:1](https://www.vulnhub.com/entry/node-1,252/) | Currently broken |
-| 10.11.11.?? | Medium | [B2R - wakanda:1](https://www.vulnhub.com/entry/wakanda-1,251/) | Currently broken |
+| 10.11.11.34 | Medium | [B2R - wakanda:1](https://www.vulnhub.com/entry/wakanda-1,251/) | |
 | 10.11.11.?? | Medium | [B2R - Rotating Fortress:1.0.1](https://www.vulnhub.com/entry/rotating-fortress-101,248/) | Currently broken |
 | 10.11.11.?? | Medium | [B2R - Bulldog:2](https://www.vulnhub.com/entry/bulldog-2,246/) | Currently broken |
 | 10.11.11.37 | Medium | [B2R - ch4inrulz:1.0.1](https://www.vulnhub.com/entry/ch4inrulz-101,247/) | |
