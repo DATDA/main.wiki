@@ -13,6 +13,7 @@
 | 10.11.11.?? | Easy | [B2R - Android4:1](https://www.vulnhub.com/entry/android4-1,233/) | Currently broken |
 | 10.11.11.?? | Easy | [B2R - Temple of Doom:1](https://www.vulnhub.com/entry/temple-of-doom-1,243/) | Currently broken |
 | 10.11.11.33 | Easy | [B2R - Lin.Security:1](https://www.vulnhub.com/entry/linsecurity-1,244/) | |
+| 10.11.11.?? | Medium | [B2R - Node:1](https://www.vulnhub.com/entry/node-1,252/) | Currently broken |
 
 ### Don't Hack These:
 
