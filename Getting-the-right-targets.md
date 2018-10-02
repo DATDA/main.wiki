@@ -23,7 +23,6 @@
 | 10.11.11.?? | Medium | [B2R - Blacklight:1](https://www.vulnhub.com/entry/blacklight-1,242/) | Currently broken |
 | 10.11.11.?? | Medium | [B2R - Basic Pentesting:2](https://www.vulnhub.com/entry/basic-pentesting-2,241/) | Currently broken |
 | 10.11.11.38 | Medium | [B2R - GoldenEye:1](https://www.vulnhub.com/entry/goldeneye-1,240/) | |
-| 10.11.11.?? | Medium | [B2R - Temple of Doom:1](https://www.vulnhub.com/entry/temple-of-doom-1,243/) | Currently broken |
 
 ### Don't Hack These:
 
