@@ -21,7 +21,7 @@
 | 10.11.11.35 | Medium | [B2R - Rotating Fortress:1.0.1](https://www.vulnhub.com/entry/rotating-fortress-101,248/) | |
 | 10.11.11.?? | Medium | [B2R - Bulldog:2](https://www.vulnhub.com/entry/bulldog-2,246/) | Currently broken |
 | 10.11.11.37 | Medium | [B2R - ch4inrulz:1.0.1](https://www.vulnhub.com/entry/ch4inrulz-101,247/) | |
-| 10.11.11.?? | Medium | [B2R - Basic Pentesting:2](https://www.vulnhub.com/entry/basic-pentesting-2,241/) | Currently broken |
+| 10.11.11.36 | Medium | [B2R - Basic Pentesting:2](https://www.vulnhub.com/entry/basic-pentesting-2,241/) | |
 | 10.11.11.38 | Medium | [B2R - GoldenEye:1](https://www.vulnhub.com/entry/goldeneye-1,240/) | |
 
 ### Don't Hack These:
