@@ -16,6 +16,9 @@
 | 10.11.11.40 | Easy | [B2R - MinU:1](https://www.vulnhub.com/entry/minu-1,235/) | |
 | 10.11.11.39 | Easy | [B2R - JIS-CTF:VulnUpload](https://www.vulnhub.com/entry/jis-ctf-vulnupload,228/) | |
 | 10.11.11.?? | Easy | [B2R - Blacklight:1](https://www.vulnhub.com/entry/blacklight-1,242/) | Currently broken |
+| 10.11.11.41 | Easy | [B2R - Bob:1.0.1](https://www.vulnhub.com/entry/bob-101,226/) | |
+| 10.11.11.?? | Easy | [B2R - Pinky's Palace:v1](https://www.vulnhub.com/entry/pinkys-palace-v1,225/) | Currently broken |
+| 10.11.11.42 | Easy | [B2R - BlackMarket:1](https://www.vulnhub.com/entry/blackmarket-1,223/) | |
 | 10.11.11.?? | Medium | [B2R - Node:1](https://www.vulnhub.com/entry/node-1,252/) | Currently broken |
 | 10.11.11.34 | Medium | [B2R - wakanda:1](https://www.vulnhub.com/entry/wakanda-1,251/) | |
 | 10.11.11.35 | Medium | [B2R - Rotating Fortress:1.0.1](https://www.vulnhub.com/entry/rotating-fortress-101,248/) | |
