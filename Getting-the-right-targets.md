@@ -19,6 +19,11 @@
 | 10.11.11.41 | Easy | [B2R - Bob:1.0.1](https://www.vulnhub.com/entry/bob-101,226/) | |
 | 10.11.11.?? | Easy | [B2R - Pinky's Palace:v1](https://www.vulnhub.com/entry/pinkys-palace-v1,225/) | Currently broken |
 | 10.11.11.42 | Easy | [B2R - BlackMarket:1](https://www.vulnhub.com/entry/blackmarket-1,223/) | |
+| 10.11.11.?? | Easy | [B2R - XVWA:1](https://www.vulnhub.com/entry/xtreme-vulnerable-web-application-xvwa-1,209/) | Currently broken |
+| 10.11.11.?? | Easy | [B2R - LazySysAdmin:1](https://www.vulnhub.com/entry/lazysysadmin-1,205/) | Currently broken |
+| 10.11.11.?? | Easy | [B2R - Cyberry:1](https://www.vulnhub.com/entry/cyberry-1,217/) | Currently broken |
+| 10.11.11.?? | Easy | [B2R - USV:2017](https://www.vulnhub.com/entry/usv-2017,219/) | Currently broken |
+| 10.11.11.?? | Easy | [B2R - Bulldog:1](https://www.vulnhub.com/entry/bulldog-1,211/) | Currently broken |
 | 10.11.11.?? | Medium | [B2R - Node:1](https://www.vulnhub.com/entry/node-1,252/) | Currently broken |
 | 10.11.11.34 | Medium | [B2R - wakanda:1](https://www.vulnhub.com/entry/wakanda-1,251/) | |
 | 10.11.11.35 | Medium | [B2R - Rotating Fortress:1.0.1](https://www.vulnhub.com/entry/rotating-fortress-101,248/) | |
