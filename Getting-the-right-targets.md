@@ -24,6 +24,7 @@
 | 10.11.11.50 | Easy | [B2R - Cyberry:1](https://www.vulnhub.com/entry/cyberry-1,217/) | |
 | 10.11.11.?? | Easy | [B2R - USV:2017](https://www.vulnhub.com/entry/usv-2017,219/) | Currently broken |
 | 10.11.11.?? | Easy | [B2R - Bulldog:1](https://www.vulnhub.com/entry/bulldog-1,211/) | Currently broken |
+| 10.11.11.?? | Easy | [B2R - RickdiculouslyEasy:1](https://www.vulnhub.com/entry/rickdiculouslyeasy-1,207/) | Currently broken |
 | 10.11.11.?? | Medium | [B2R - Node:1](https://www.vulnhub.com/entry/node-1,252/) | Currently broken |
 | 10.11.11.34 | Medium | [B2R - wakanda:1](https://www.vulnhub.com/entry/wakanda-1,251/) | |
 | 10.11.11.35 | Medium | [B2R - Rotating Fortress:1.0.1](https://www.vulnhub.com/entry/rotating-fortress-101,248/) | |
