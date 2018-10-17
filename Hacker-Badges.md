@@ -70,26 +70,26 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 |Badge|Task|Holders|
 |--|--|--|
 |ESCAPE|[Escape a restricted Bash shell](https://pen-testing.sans.org/blog/2012/06/06/escaping-restricted-linux-shells)|@Nobody|
-|Scriptz|Write a script|@Nobody|
-|Extraction|Extract hashes from a restricted shadow file|@Nobody|
+|Scriptz|[Write a script](http://linuxcommand.org/lc3_wss0010.php)|@Nobody|
+|Extraction|[Extract hashes from a restricted shadow file](https://pentestlab.blog/2012/07/23/dumping-and-cracking-unix-password-hashes/)|@Nobody|
 #### Lock Picking
 |Badge|Task|Holders|
 |--|--|--|
-|Master|Pick a MasterLock|@Nobody|
-|Kwikset|Pick a Kwikset|@Nobody|
-|Tubular|Pick a tubular lock|@Nobody|
-|TSA|Pick a 'TSA-Approved' lock|@Nobody|
-|Combo # 5|Pick a single-dial combination lock|@Nobody|
-|Combo # 6|Pick a multi-dial combination lock|@Nobody|
-|Cuff Me!|Pick your way out of handcuffs|@Nobody|
+|Master|[Pick a MasterLock](https://www.wikihow.com/Pick-a-Master-Padlock)|@Nobody|
+|Kwikset|[Pick a Kwikset](https://boingboing.net/2013/08/04/attacking-the-popular-kwikset.html)|@Nobody|
+|Tubular|[Pick a tubular lock](https://www.wikihow.com/Pick-a-Tubular-Lock)|@Nobody|
+|TSA|[Pick a 'TSA-Approved' lock](https://lock-picking.wonderhowto.com/how-to/is-why-your-tsa-approved-luggage-locks-are-useless-0164446/)|@Nobody|
+|Combo # 5|[Pick a single-dial combination lock](https://www.instructables.com/id/Cracking-Single-Dial-Combination-Locks/)|@Nobody|
+|Combo # 6|[Pick a multi-dial combination lock](https://unitedlocksmith.net/blog/6-best-ways-to-open-a-bike-lock)|@Nobody|
+|Cuff Me!|[Pick your way out of handcuffs](https://mentalfloss.com/article/52447/how-get-out-handcuffs)|@Nobody|
 #### Social Engineering
 |Badge|Task|Holders|
 |--|--|--|
-|Tailgater|Tailgate into a building you don't have access to|@Nobody|
-|Phishing|Phish a target and get some creds|@Nobody|
-|V-realy?|Vish a target and get some creds|@Nobody|
-|Actor|Use impersonation to gain access to somewhere you don't have access to|@Nobody|
-|No Way Me Too!|Social someone in-person and get them to reveal confidential information|@Nobody|
+|Tailgater|[Tailgate into a building you don't have access to](https://blog.mailfence.com/what-is-tailgating/)|@Nobody|
+|Phishing|[Phish a target and get some creds](https://www.pentestgeek.com/phishing/how-do-i-phish-advanced-email-phishing-tactics)|@Nobody|
+|V-realy?|[Vish a target and get some creds](https://blog.raxis.com/2018/04/04/phishing-part-2-calls/)|@Nobody|
+|Actor|[Use impersonation to gain access to somewhere you don't have access to](https://www.social-engineer.org/framework/attack-vectors/impersonation/)|@Nobody|
+|No Way Me Too!|[Social someone in-person and get them to reveal confidential information](https://www.social-engineer.org/framework/influencing-others/influence-tactics/liking/)|@Nobody|
 #### CTF
 |Badge|Task|Holders|
 |--|--|--|
