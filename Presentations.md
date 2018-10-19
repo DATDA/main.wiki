@@ -20,3 +20,7 @@ This is how we generate most of the content for our meetings so if you think tha
 
 ## Fun 😸
 * [Gmod Hacking](https://github.com/DATDA/main/blob/master/presentations/Gmod%20Hacking.pdf)
+
+## Security
+* [Tor](https://github.com/DATDA/main/blob/master/presentations/tor.pdf)
+* [Tor Hidden Services](https://github.com/DATDA/main/blob/master/presentations/tor_hidden_service.pdf)
