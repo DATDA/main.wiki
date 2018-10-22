@@ -1,7 +1,7 @@
 #### Want stuff to hack? Here's what we're serving from the closet.
 [How to Connect](https://github.com/DATDA/main/wiki/Getting-the-right-connections)
 
-### Hack These:
+### Hack These (Sandbox Network):
 
 | IP | Level | System | Notes |
 | -- | -- | -- | -- |
@@ -33,7 +33,7 @@
 | 10.11.11.36 | Medium | [B2R - Basic Pentesting:2](https://www.vulnhub.com/entry/basic-pentesting-2,241/) | |
 | 10.11.11.38 | Medium | [B2R - GoldenEye:1](https://www.vulnhub.com/entry/goldeneye-1,240/) | |
 
-### Hack These, If You Can:
+### Hack These, If You Can (Blue Team Network):
 Note: All are in a private subnet accessible through 10.11.11.3 to simulate a public/private corporate network connected to the internet. 
 
 | Private IP | Public Port | System | HIDS/AV | Notes |
