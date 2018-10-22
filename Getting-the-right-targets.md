@@ -33,6 +33,21 @@
 | 10.11.11.36 | Medium | [B2R - Basic Pentesting:2](https://www.vulnhub.com/entry/basic-pentesting-2,241/) | |
 | 10.11.11.38 | Medium | [B2R - GoldenEye:1](https://www.vulnhub.com/entry/goldeneye-1,240/) | |
 
+### Hack These, If You Can:
+Note: All are in a private subnet accessible through 10.11.11.3 to simulate a public/private corporate network connected to the internet. 
+
+| Private IP | Public Port | System | HIDS/AV | Notes |
+| -- | -- | -- | -- | -- |
+| 192.168.1.1 | - | pfSense | - | In-line firewall for the entire network |
+| 192.168.1.2 | 22 | SecurityOnion | OSSEC | SIEM for the network. Has a network tap in-front of the firewall. |
+| 192.168.1.3 | - | DC01 | OSSEC/MSDefender | Windows Server 2016 acting as the Domain Controller (DATDA.local)|
+| 192.168.1.4 | 80 | Ubuntu 16 | OSSEC | Apache webserver for static pages |
+| 192.168.1.5 | 8080 | Ubuntu 18 | - | Nginx webserver + php7.2 serving picoCMS |
+| 192.168.1.6 | - | Windows 10 | MSDefender | Workstation, joined to the DATDA domain |
+| 192.168.1.7 | - | CentOS 7 | - | - |
+| 192.168.1.8 | - | Windows 7 | MSDefender? | Workstation |
+| 192.168.1.9 | - | Windows 8.2 | MSDefender? | Workstation |
+
 ### Don't Hack These:
 
 | IP | System | Notes |
