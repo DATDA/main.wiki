@@ -33,7 +33,7 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 |Badge|Task|Holders|
 |--|--|--|
 |Ceasar|[Implement a rot13 encoder/decoder physically](https://inventwithpython.com/hacking/chapter1.html)|@Nobody|
-|OTP|[Implement a One-Time-Pad encoder/decoder](https://en.wikipedia.org/wiki/One-time_pad)|@Nobody|
+|OTP|[Implement a One-Time-Pad encoder/decoder](https://github.com/DATDA/main/blob/master/crypto/otp_machine.py)|@bugg|
 #### OSINT
 |Badge|Task|Holders|
 |--|--|--|
