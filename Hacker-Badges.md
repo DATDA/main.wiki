@@ -25,7 +25,7 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### RF
 |Badge|Task|Holders|
 |--|--|--|
-|Cracking WEP|[Crack a WEP network](http://highaltitudehacks.com/2014/10/27/wifite-walkthrough-part-1-cracking-wep-access-points/)|@Nobody|
+|Cracking WEP|[Crack a WEP network](https://github.com/DATDA/main/blob/master/presentations/wep.pdf)|@bugg|
 |Cracking WPA|[Crack a WPA network](https://github.com/DATDA/main/blob/master/presentations/WiFiHackingwithAircrackandJohnTheRipper.md)|@bugg|
 |Bluetooth|[Crack a Bluetooth pairing PIN](https://null-byte.wonderhowto.com/how-to/hack-bluetooth-part-1-terms-technologies-security-0163977/)|@Nobody|
 |Out of Thin Air|[Sniff an unencrypted user/pass off public WiFi](https://www.androidauthority.com/capture-data-open-wi-fi-726356/)|@Nobody|
