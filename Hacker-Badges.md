@@ -58,7 +58,7 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### Net
 |Badge|Task|Holders|
 |--|--|--|
-|Secure?|[Brute force an ssh login over the network](https://linuxconfig.org/ssh-password-testing-with-hydra-on-kali-linux)|@Nobody|
+|Secure?|[Brute force an ssh login over the network](https://github.com/DATDA/main/blob/master/presentations/hydra.pdf)|@bugg|
 |Forms|[Brute force an HTML forms login over the network](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-online-web-form-passwords-with-thc-hydra-burp-suite-0160643/)|@Nobody|
 |A/S/L?|[Setup a 'chat server' using Netcat](https://github.com/DATDA/main/blob/master/networking/chat.sh) |@bugg|
 #### Web
