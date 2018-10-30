@@ -60,7 +60,7 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 |--|--|--|
 |Secure?|[Brute force an ssh login over the network](https://linuxconfig.org/ssh-password-testing-with-hydra-on-kali-linux)|@Nobody|
 |Forms|[Brute force an HTML forms login over the network](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-online-web-form-passwords-with-thc-hydra-burp-suite-0160643/)|@Nobody|
-|A/S/L?|[Setup a 'chat server' using Netcat](https://linoxide.com/tools/simple-chat-netcat-linux/) |@Nobody|
+|A/S/L?|[Setup a 'chat server' using Netcat](https://github.com/DATDA/main/blob/master/networking/chat.sh) |@bugg|
 #### Web
 |Badge|Task|Holders|
 |--|--|--|
