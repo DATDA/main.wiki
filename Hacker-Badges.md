@@ -42,7 +42,7 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### Forensics
 |Badge|Task|Holders|
 |--|--|--|
-|Deleted|[Recover a 'Deleted' file](https://www.lifewire.com/how-to-recover-deleted-files-2622870)|@Nobody|
+|Deleted|[Recover a 'Deleted' file](https://github.com/DATDA/main/blob/master/presentations/basic_forensics.pdf)|@bugg|
 #### Reversing
 |Badge|Task|Holders|
 |--|--|--|
