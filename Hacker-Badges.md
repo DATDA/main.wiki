@@ -93,7 +93,7 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### CTF
 |Badge|Task|Holders|
 |--|--|--|
-|Point|[Put a point on the board in any CTF](https://www.endgame.com/blog/technical-blog/how-get-started-ctf)|@Nobody|
+|Point|[Put a point on the board in any CTF](https://github.com/DATDA/main/blob/master/presentations/picoCTF.pdf)|@bugg|
 |Rackin'-'em-up|[Find 5 flags in a single CTF](https://www.reddit.com/r/netsec/comments/y0nnu/we_are_samurai_ctf_and_we_won_defcon_ctf_this/)|@Nobody|
 |Chicken-Dinner|[Win a CTF as part of a team](https://www.reddit.com/r/netsec/comments/1k1oh4/we_are_the_plaid_parliament_of_pwning_ask_us/)|@Nobody|
 |One-Man-Army|[Win a CTF All By Yourself!](https://trailofbits.github.io/ctf/)|@Nobody|
