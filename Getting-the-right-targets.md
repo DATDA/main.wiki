@@ -7,7 +7,7 @@
 | -- | -- | -- | -- |
 | 10.11.11.4 | Easy | [metasploitable](https://metasploit.help.rapid7.com/docs/metasploitable-2-exploitability-guide) | msfadmin password changed |
 | 10.11.11.5 | Easy | [OWASP Bricks](https://sechow.com/bricks/) | Currently broken |
-| 10.11.11.25 | Easy | [DVWA](http://www.dvwa.co.uk/) | admin:password |
+| 10.11.11.55 | Easy | [DVWA](http://www.dvwa.co.uk/) | admin:password |
 | 10.11.11.30 | Easy | [B2R - Lampiao](https://www.vulnhub.com/entry/lampiao-1,249/) | |
 | 10.11.11.31 | Easy | [B2R - Toppo:1](https://www.vulnhub.com/entry/toppo-1,245/) | |
 | 10.11.11.?? | Easy | [B2R - Android4:1](https://www.vulnhub.com/entry/android4-1,233/) | Currently broken |
