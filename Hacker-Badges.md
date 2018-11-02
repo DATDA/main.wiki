@@ -37,8 +37,8 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### OSINT
 |Badge|Task|Holders|
 |--|--|--|
-|Stalker|[Find a relative's address listed publicly online](https://osintframework.com/)|@Nobody|
-|Call me maybe|[Find a relative's phone number listed publicly online](https://osintframework.com/)|@Nobody|
+|Stalker|[Find a relative's address listed publicly online](https://github.com/DATDA/main/blob/master/presentations/osint.pdf)|@bugg|
+|Call me maybe|[Find a relative's phone number listed publicly online](https://github.com/DATDA/main/blob/master/presentations/osint.pdf)|@bugg|
 #### Forensics
 |Badge|Task|Holders|
 |--|--|--|
