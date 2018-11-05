@@ -18,6 +18,8 @@ This is how we generate most of the content for our meetings so if you think tha
 * [DOS Attacks and Mitigation](https://github.com/DATDA/main/wiki/DOS)
 * [DNS Rebinding](https://github.com/DATDA/main/blob/master/presentations/DNS%20Rebinding.pdf)
 * [SQL Injection](https://github.com/DATDA/main/blob/master/presentations/SQL%20Injection%20%26%20Password%20Storage.pdf)
+* [Hydra](https://github.com/DATDA/main/blob/master/presentations/hydra.pdf)
+* [Hydra-FORMS](https://github.com/DATDA/main/blob/master/presentations/hydra_forms.pdf)
 
 ## Fun 😸
 * [Gmod Hacking](https://github.com/DATDA/main/blob/master/presentations/Gmod%20Hacking.pdf)
@@ -27,3 +29,12 @@ This is how we generate most of the content for our meetings so if you think tha
 * [Tor Hidden Services](https://github.com/DATDA/main/blob/master/presentations/tor_hidden_service.pdf)
 * [SOC Talk - What iz?](https://github.com/DATDA/main/blob/master/presentations/soc_talk_what_iz.pdf)
 * [SOC Talk - Security Onion](https://github.com/DATDA/main/blob/master/presentations/soc_talk_security_onion.pdf)
+
+## OSINT
+* [OSINT Basics](https://github.com/DATDA/main/blob/master/presentations/osint.pdf)
+
+## Forensics
+* [Data Recovery](https://github.com/DATDA/main/blob/master/presentations/basic_forensics.pdf)
+
+## CTF Writeups
+* [picoCTF](https://github.com/DATDA/main/blob/master/presentations/picoCTF.pdf)
