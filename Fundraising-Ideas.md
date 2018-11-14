@@ -18,3 +18,4 @@ This grand list encompasses all past, present, and future ideas related to fundr
 |Lockpicks|-|-|Future|$1-100/yr|Many conflicting ideas about liability and legality and where we would find a long-term market.|
 |Silent Auction|Failure|No|Past|-$???|We did an auction hosted by a fraternity and gave several computers worth several hundred dollars and returned with like $20|
 |DATDA IT|Success|Probably?|Present|$5/mo|Although recently not very popular we generally make a bit of money on this in the long-term|
+|Big Donors|Success|Yes|Present|$?,????|UWEFE/GreenHouse Data/ASUW/CEDAR/COSC/Handel IT/Trihydro/UL Labs|
