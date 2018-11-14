@@ -33,6 +33,7 @@
     * [Secretarial Duties](./Secretarial-Duties)
     * [Treasurer Duties](./Treasurer-Duties)
     * [Fund-raiser Duties](./Fund-Raiser-Duties)
+      * [Fundraising Ideas](./Fundraising-Ideas)
     * [Recruitment Duties](./Recruiting-Officer-Duties)
   * [Necessary Duties](./Club-Roles-and-Responsibilities)
     * [Website Admin](./Website-Admin)
