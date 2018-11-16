@@ -3,7 +3,7 @@ This grand list encompasses all past, present, and future ideas related to fundr
 
 | Idea | Outcome | Worthwhile | Status | Est. Returns | Comments |
 |-|-|-|-|-|-|
-|Bake Sale|Pending| - |Present|$100/mo|Preliminary estimations indicate bread is the most cost-effective by far|
+|Bake Sale|Success|Yes|Present|$50-100/mo|Bread is the most cost-effective by far. Needs more marketing to be more effective.|
 |Restaurant Fundraising|Pending| - |Present|?|For FA18 we are using GroupRaise and Mr. Jims|
 |Podcast|-|-|Future|$0-100/mo|There appeared interest in doing one and it appears reasonable|
 |GoFundMe|Failure|No|Past|$15|We tried this as another way donors could fund us for DEF CON, however we didn't really use it|
