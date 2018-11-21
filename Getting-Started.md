@@ -33,7 +33,7 @@ You are about to get started learning about computer security which comes with i
 - Get familiar with **sandboxing and file checking tools**. Virtual machines are usually the go to for opening risky files but have been known to be exploitable(i.e. the baddie breaks free from the VM and runs loose on your actual machine). VirtualBox and VMWare are the two most common. Dont open risky PDF, MS Office, or zip files on you own machine without scanning them, your antivirus will help with this. For exploring ZIP files, get familiar with the [binwalk](https://github.com/ReFirmLabs/binwalk/wiki/quick-start-guide) program on linux, this will tell you exactly what is inside of a file(i.e. ZIP), as there may be some bad script hidden and set to execute when you [unzip the folder](https://en.wikipedia.org/wiki/Zip_bomb).
 - Buy yourself a **VPN subscription**. You'll be looking up a lot of stuff that has performed illegal activities before you knew about it, but why should you let others know your looking that up? A VPN will keep your activities fairly anonymous on the internet as well as providing an extra layer of encryption for you. With any sort of free VPN, you will be the product and that company will sell your internet history elsewhere, so fork up the bitcorn and pay.
 - Use **javascript and tracking blockers** in your web browser. These will prevent Google Analytics from triggering and recording a visit to the site, as well as any other malicious javascript that might execute. For more tips see our Online Safety talks under the Presentation categories on the [wiki page](https://github.com/DATDA/main/wiki).
-- **Dont blindly click on links**. See where they go first and determine whether or not that is a place that you actually want to go to.
+- **Dont blindly click on links**. See where they go first and determine whether or not that is a place that you actually want to go to. Sometimes throughout this site you will see [defanged urls](https://www.ibm.com/support/knowledgecenter/en/SSBRUQ_30.0.0/com.ibm.resilient.doc/install/resilient_install_defangURLs.htm) which is the process of slightly altering web links and addresses to prevent an accidental click-through to a malicious location. 
 
 <p id="linux"></p>
 
@@ -66,7 +66,7 @@ After you have successfully installed either a VM or RM (real machine) then [her
 <p id="networking"></p>
 
 # Network Forensics  
-**Overview:** -  
+**Overview:** - Everything that is connected is useless unless it can communicate over that connection. Learn how networked communication works and how to extract meaningful information from network traffic captures. We have a [directory of network](https://github.com/DATDA/main/tree/master/networking) tools and scripts from past presentations and activities to check out.
 **Search Terms:** Wireshark, OSI model, TCP/IP model, network packet structure,
 - **Beginning:** Read up on the [OSI](https://en.wikipedia.org/wiki/OSI_model) and
 [TCP/IP](https://www.geeksforgeeks.org/computer-network-tcpip-model/) models. These are different reference models used to define exactly at what [layer of abstraction](https://en.wikipedia.org/wiki/Abstraction_layer) you are currently looking/referencing. An understanding of these layers is the bottom of this learning pyramid
@@ -84,6 +84,10 @@ After you have successfully installed either a VM or RM (real machine) then [her
 # Web Technologies  
 **Overview:** - Everything is online nowadays. Most of it is crap. Here we exploit the crap. Learn how websites run and operate.  
 **Search Terms:** HTML, HTML5, Javascript, NodeJS, CSS(styling for webpages, not super important but it's a thing), PHP, ASPnet
+- Become familiar with the structure of an HTML document. Learn about div, form, input, and script tags and their functionality. 
+- Learn some javascript. This is in almost every website and has been growing in popularity recently. Many different web exploits are through the javascript framework of the website so knowing this will get you a long way. This also allows you to perform some web scraping activities such as easily pulling all the information from a table into a csv output straight from your browser. 
+- CSS is the web language that controls style and use useful to have a general understanding of. We have discovered some sites trying to obfuscate through CSS so explore the CSS methods for showing or hiding content.
+- PHP is a backend server language that powers many websites such as WordPress. Understand how [form submissions](https://www.w3schools.com/php/php_forms.asp) work will be useful, this is the most common way for outsiders to interact with the actual server.
 * We offer a number of vulnerable website sandboxes for exploration in our [playground](https://github.com/DATDA/main/wiki/Getting-the-right-connections).
 
 <p id="databases"></p>
@@ -91,7 +95,8 @@ After you have successfully installed either a VM or RM (real machine) then [her
 # Databases
 **Overview:** - Almost everything and its mother is being stored in a database. Here you will learn how databases function and how to properly exploit them.  
 ***Search Terms:*** SQL(Standard Query Language), NoSQL, SQLite, MySQL, MariaDB, MongoDB  
-
+- Learn SQL, structured query language. This is the language of pretty much all [relational databases](https://en.wikipedia.org/wiki/Relational_database). Learn how to create/delete/update databases, tables, and records using SQL. Then read about [SQL injection](https://www.w3schools.com/sql/sql_injection.asp) techniques which are an extremely common web application exploit and it is possible to find very revealing contained within the database with this technique.
+ 
 <p id="reversing"></p>
 
 # Reverse Engineering
@@ -105,5 +110,5 @@ After you have successfully installed either a VM or RM (real machine) then [her
 <p id="crypto"></p>
 
 # Crypto
-**Overview:** - Using fancy maths we are able to convert normal plain text into incomprehensible garbage that nobody can read unless they have the secret key. Learn basic hashing and encryption techniques.
+**Overview:** - Using fancy maths we are able to convert normal plain text into incomprehensible garbage that nobody can read unless they have the secret key. Learn basic hashing and encryption techniques. Check out our [crypto directory](https://github.com/DATDA/main/tree/master/crypto) for scripts and files from our past presentations and activities.
 **Search Terms:** hashing, SHA256, DES, base64, elliptic curves(possibly backdoored)
