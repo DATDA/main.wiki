@@ -16,8 +16,8 @@ So, without further ado, I prezent to you a list of topics/walkthroughs to get y
 * [Things to Know Before](#before)
 * [Linux Basics](#linux)
 * [Command Line](#commandline)
-* [Wireless](#wireless)
 * [Network Forensics](#networking)
+* [Wireless](#wireless)
 * [OSINT](#osint)
 * [Websites](#websites)
 * [Databases](#databases)
@@ -57,12 +57,6 @@ After you have successfully installed either a VM or RM (real machine) then [her
 **Overview:** - This is where the real power is. Unleash the power of the terminal explore the world of green text against a black background. Learn basic concepts for navigating around the commandline and using the many tools callable from a few keystrokes.  
 **Search Terms:** Terminal, Bash,
 
-<p id="wireless"></p>
-
-# Wireless  
-**Overview:** - Your home router provides it, so does your school, your phone, contactless payment systems, and everything without a cord. Learn about how wifi, bluetooth, and other wireless technologies work.  
-**Search Terms:** wifi, aircrack-ng, bluetooth, bluesnarf, NFC/RFID,
-
 <p id="networking"></p>
 
 # Network Forensics  
@@ -72,6 +66,12 @@ After you have successfully installed either a VM or RM (real machine) then [her
 [TCP/IP](https://www.geeksforgeeks.org/computer-network-tcpip-model/) models. These are different reference models used to define exactly at what [layer of abstraction](https://en.wikipedia.org/wiki/Abstraction_layer) you are currently looking/referencing. An understanding of these layers is the bottom of this learning pyramid
 
 - **Practice:** Procure a copy of [Practical Packet Analysis](https://nostarch.com/packetanalysis3) for a good introductory walkthrough of exploring all sorts of wireless packet structures and scenarios associated with reading wireless data with Wireshark. If you want to explore the packets on your own then still visit that webpage and download the zip file containing the packet captures used in the book. These are free and you can open them up with Wireshark to walkthrough the network traffic and make your own determination of what is happening. [This Site](https://www.netresec.com/?page=PcapFiles) also has a good list of different types of network traffic
+
+<p id="wireless"></p>
+
+# Wireless  
+**Overview:** - Your home router provides it, so does your school, your phone, contactless payment systems, and everything without a cord. Learn about how wifi, bluetooth, and other wireless technologies work.  
+**Search Terms:** wifi, aircrack-ng, bluetooth, bluesnarf, NFC/RFID,
 
 <p id="osint"></p>
 
