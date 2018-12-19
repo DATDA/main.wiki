@@ -57,6 +57,7 @@ There is also several other security oriented virtual machines that are worth ex
 * [Flare VM](https://www.fireeye.com/blog/threat-research/2017/07/flare-vm-the-windows-malware.html) FireEye reverse engineering Win10 VM.
 
 <p id="home-net"></p>
+
 # Home Network
 The best way to practice these skills is by actually setting up and configuring machines on a network. Researchers at Idaho National Labs recommended that if you do not have your own somewhat advanced home network then you should begin doing that right away. Visit the pawn shop or WillGoodz for some cheap hardware(switches, routers, small cheap desktops, etc.) and build up. Below are some resources for guidance on how to setup your own home laboratory for doing security research:  
 * https://www.cyberstudents.org/blog-post/build-your-own-lab/
