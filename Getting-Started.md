@@ -15,6 +15,7 @@ So, without further ado, I prezent to you a list of topics/walkthroughs to get y
 
 * [Things to Know Before](#before)
 * [Linux Basics](#linux)
+* [Home Network](#home-net)
 * [Command Line](#commandline)
 * [Network Forensics](#networking)
 * [Wireless](#wireless)
@@ -50,6 +51,19 @@ To start learning some more Linux as well as begin exploring a common system for
 * [Youtube](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&cad=rja&uact=8&ved=0ahUKEwiqvMWvpJHWAhXpgVQKHZRBAl4QtwIIjQEwBg&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DFvdJAJnlFz0&usg=AFQjCNGhGWTqP_gASRelb-T-O4JDXBgdTQ) NOTE: not previewed
 
 After you have successfully installed either a VM or RM (real machine) then [here is a page with 10 tutorials](https://www.techworm.net/2016/11/top-10-best-tutorials-start-learning-hacking-kali-linux.html) covering some things you can do with Kali.
+
+There is also several other security oriented virtual machines that are worth exploring:
+* [SANS SIFT Incident Response VM](https://digital-forensics.sans.org/community/downloads)
+* [Flare VM](https://www.fireeye.com/blog/threat-research/2017/07/flare-vm-the-windows-malware.html) FireEye reverse engineering Win10 VM.
+
+<p id="home-net"></p>
+# Home Network
+The best way to practice these skills is by actually setting up and configuring machines on a network. Researchers at Idaho National Labs recommended that if you do not have your own somewhat advanced home network then you should begin doing that right away. Visit the pawn shop or WillGoodz for some cheap hardware(switches, routers, small cheap desktops, etc.) and build up. Below are some resources for guidance on how to setup your own home laboratory for doing security research:  
+* https://www.cyberstudents.org/blog-post/build-your-own-lab/
+* https://systemoverlord.com/2017/10/24/building-a-home-lab-for-offensive-security-basics.html
+* https://www.reddit.com/r/homelab/comments/80r2d0/how_do_i_secure_my_homelab/
+* https://www.udemy.com/build-your-own-cyber-lab-at-home/
+* http://www.irongeek.com/security/building-an-infosec-lab-on-the-cheap.htm
 
 <p id="commandline"></p>
 
