@@ -115,12 +115,13 @@ The best way to practice these skills is by actually setting up and configuring 
 <p id="reversing"></p>
 
 # Reverse Engineering
-**Overview:** - The goal of this section is to turn machine code back into a human readable format. Learn how to determine the contents of compiled and obfuscated programs.
-**Search Terms:** Decompiling, IDA Pro, HexRays, obfuscation,
+**Overview:** - The goal of this section is to turn machine code back into a human readable format. Learn how to determine the contents of compiled and obfuscated programs.  
+**Search Terms:** Decompiling, IDA Pro, HexRays, obfuscation, RE
 * [Introductory Reversing course](https://sites.google.com/secured.org/malwareunicorn/reverse-engineering/re101) from Malware Unicorn.
 * [Beginning Reversing Videos](https://www.youtube.com/channel/UCLDnEn-TxejaDB8qm2AUhHQ) from MalwareTech.
 * [Malware Analysis for Hedgehogs](https://www.youtube.com/channel/UCVFXrUwuWxNlm6UNZtBLJ-A)
-
+* [Create a Windows VM for malware research](https://zeltser.com/free-malware-analysis-windows-vm/)
+* [Setup FLARE VM tools](https://github.com/fireeye/flare-vm) - useful PowerShell script to auto install a lot of common RE tools.
 
 <p id="crypto"></p>
 
