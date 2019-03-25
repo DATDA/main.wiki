@@ -122,6 +122,7 @@ The best way to practice these skills is by actually setting up and configuring 
 * [Malware Analysis for Hedgehogs](https://www.youtube.com/channel/UCVFXrUwuWxNlm6UNZtBLJ-A)
 * [Create a Windows VM for malware research](https://zeltser.com/free-malware-analysis-windows-vm/)
 * [Setup FLARE VM tools](https://github.com/fireeye/flare-vm) - useful PowerShell script to auto install a lot of common RE tools.
+* The NSA recently released a new tool aimed at providing an open source competitor to [IDA Pro](https://www.hex-rays.com/products/ida/), called [Ghidra](https://github.com/NationalSecurityAgency/ghidra). Follow [this link](http://ghidra.re/online-courses/) for tutorials provided by the developers. 
 
 <p id="crypto"></p>
 
