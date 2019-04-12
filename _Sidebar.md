@@ -34,7 +34,7 @@
     * [Treasurer Duties](./Club-Roles-and-Responsibilities#treasurer-duties)
     * [Fund-raiser Duties](./Club-Roles-and-Responsibilities#fund-raiser-duties)
       * [Fundraising Ideas](./Fundraising-Ideas)
-    * [Recruitment Duties](./Club-Roles-and-Responsibilities
+    * [Recruitment Duties](./Club-Roles-and-Responsibilities#recruitment-duties)
   * [Necessary Duties](./Club-Roles-and-Responsibilities#necessary-duties)
     * [Website Admin](./Club-Roles-and-Responsibilities#website-admin)
     * [Chat Server Admin](./Club-Roles-and-Responsibilities#chat-server-admin)
