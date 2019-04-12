@@ -28,6 +28,8 @@ It is split into three (3) sections:
     - Discord is the primary means the club communicates so you're responsible for it. You should be made an admin and after that it's pretty straightforward. If you want to re-organize or something go for it. If it'll make a big impact on the club it's always nice to ask the club first. 
   - **Twitterz:**
     - We have and maintain a twitter account. It doesn't seem to be very popular but the more you post the more useful it will be. It's setup to follow lots of interesting people/companies/orgs in the Cyberz so it shouldn't be too hard if you're just looking to retweet things others have posted for our followers. 
+  - **Emailz:**
+    - We have a club email account, datda.uwyo@gmail.com you will be given creds and can use this to sign-up for other sites/services that the club uses.
 
 ### Treasurer Duties
 - To keep an accurate and complete record of all monetary transactions.
