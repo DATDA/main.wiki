@@ -26,7 +26,7 @@
   * [CTF Team Captain](https://github.com/DATDA/main/wiki/Proposal-for-the-creation-of-a-Capture-the-Flag-Team-Captain-position)
 ## [Certifications](./certifications)
 
-## [Roles and Responsibilities](./Club-Roles-and-Responsibilities)
+## [Roles and Responsibilities](./Club-Roles-and-Responsibilities#officer-duties)
   * [Officer Duties](./Club-Roles-and-Responsibilities)
     * [Presidential Duties](./Presidential-Duties)
     * [Vice-Presidential Duties](./Vice-Presidential-Duties)
