@@ -19,7 +19,15 @@ It is split into three (3) sections:
 
 ### Secretarial Duties
 - To keep an accurate record of most organization meetings and activities. 
+ - For this just add posts to the Github-pages site. They're just templates so just copy the previous one and put in your content. Also post this to the #Announcements channel in the Discord so everyone can see/reference easily.
 - To take charge of all group-wide correspondence.
+ - *Mailing List:*
+  - Send out an email every week before the meetings to the mailing list. Include useful information like what topics the meeting will likely cover and how to unsubscribe. Also send out mailings for any important events. Sending them through the Engineering mailing list (through Dr. Barrot) or through the COSC mailing list (through the COSC secretary) is a great way to build awareness for bigger events (CTFs, PiPwn, Speakers, etc.).
+  - To get powerz to the mailing list talk to Ward and tell him you're the new secretary.
+ - *Discord:*
+  - Discord is the primary means the club communicates so you're responsible for it. You should be made an admin and after that it's pretty straightforward. If you want to re-organize or something go for it. If it'll make a big impact on the club it's always nice to ask the club first. 
+ - *Twitterz:*
+  - We have and maintain a twitter account. It doesn't seem to be very popular but the more you post the more useful it will be. It's setup to follow lots of interesting people/companies/orgs in the Cyberz so it shouldn't be too hard if you're just looking to retweet things others have posted for our followers. 
 
 ### Treasurer Duties
 - To keep an accurate and complete record of all monetary transactions.
