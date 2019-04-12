@@ -41,4 +41,4 @@
     * [Physical Servers Admin](./Physical-Servers-Admin)
   * [Other Projects](./Club-Roles-and-Responsibilities#other-projects)
     * [Made Safe In Wyoming - Liason](./Club-Roles-and-Responsibilities#made-safe-in-wyoming-liason)
-    * [Github Admin](./Github-Admin)
+    * [Github Admin](./Club-Roles-and-Responsibilities#github-admin)
