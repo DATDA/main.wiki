@@ -29,7 +29,6 @@ It is split into three (3) sections:
 ### Fund-Raiser Duties
 - To raise funds for the club and disburse them to the Treasurer upon collection.
 
-
 ## Necessary Duties
 - Things that are required for DATDA to function in a reasonable fashion but not required by the constitution.
 
@@ -65,6 +64,12 @@ It is split into three (3) sections:
 
 ## Other Projects
 - Things that keep us alive and thriving. 
+
+### Made Safe In Wyoming Liason
+TODO
+
+### Github Admin
+TODO
 
 
 *This is an archive of knowledge to be updated and passed along for the benefit of the club.*
