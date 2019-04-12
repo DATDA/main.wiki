@@ -29,6 +29,9 @@ It is split into three (3) sections:
 ### Fund-Raiser Duties
 - To raise funds for the club and disburse them to the Treasurer upon collection.
 
+### Recruitment Duties
+TODO 
+
 ## Necessary Duties
 - Things that are required for DATDA to function in a reasonable fashion but not required by the constitution.
 
