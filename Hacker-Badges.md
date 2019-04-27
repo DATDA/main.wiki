@@ -70,15 +70,15 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 |Badge|Task|Holders|
 |--|--|--|
 |ESCAPE|[Escape a restricted Bash shell](https://pen-testing.sans.org/blog/2012/06/06/escaping-restricted-linux-shells)|@Nobody|
-|Scriptz|[Write a script](http://linuxcommand.org/lc3_wss0010.php)|@Nobody|
-|Extraction|[Extract hashes from a restricted shadow file](https://pentestlab.blog/2012/07/23/dumping-and-cracking-unix-password-hashes/)|@Nobody|
+|Scriptz|[Write a script](http://linuxcommand.org/lc3_wss0010.php)|@scrypy|
+|Extraction|[Extract hashes from a restricted shadow file](https://pentestlab.blog/2012/07/23/dumping-and-cracking-unix-password-hashes/)|@scrypy|
 #### Lock Picking
 |Badge|Task|Holders|
 |--|--|--|
 |Master|[Pick a MasterLock](https://www.wikihow.com/Pick-a-Master-Padlock)|@Nobody|
 |Kwikset|[Pick a Kwikset](https://boingboing.net/2013/08/04/attacking-the-popular-kwikset.html)|@Nobody|
 |Tubular|[Pick a tubular lock](https://www.wikihow.com/Pick-a-Tubular-Lock)|@Nobody|
-|TSA|[Pick a 'TSA-Approved' lock](https://lock-picking.wonderhowto.com/how-to/is-why-your-tsa-approved-luggage-locks-are-useless-0164446/)|@Nobody|
+|TSA|[Pick a 'TSA-Approved' lock](https://lock-picking.wonderhowto.com/how-to/is-why-your-tsa-approved-luggage-locks-are-useless-0164446/)|@scrypy|
 |Combo # 5|[Pick a single-dial combination lock](https://www.instructables.com/id/Cracking-Single-Dial-Combination-Locks/)|@Nobody|
 |Combo # 6|[Pick a multi-dial combination lock](https://unitedlocksmith.net/blog/6-best-ways-to-open-a-bike-lock)|@Nobody|
 |Cuff Me!|[Pick your way out of handcuffs](https://mentalfloss.com/article/52447/how-get-out-handcuffs)|@Nobody|
@@ -93,13 +93,13 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### CTF
 |Badge|Task|Holders|
 |--|--|--|
-|Point|[Put a point on the board in any CTF](https://github.com/DATDA/main/blob/master/presentations/picoCTF.pdf)|@bugg|
-|Rackin'-'em-up|[Find 5 flags in a single CTF](https://www.reddit.com/r/netsec/comments/y0nnu/we_are_samurai_ctf_and_we_won_defcon_ctf_this/)|@Nobody|
+|Point|[Put a point on the board in any CTF](https://github.com/DATDA/main/blob/master/presentations/picoCTF.pdf)|@bugg,@scrypy|
+|Rackin'-'em-up|[Find 5 flags in a single CTF](https://www.reddit.com/r/netsec/comments/y0nnu/we_are_samurai_ctf_and_we_won_defcon_ctf_this/)|@bugg,@scrypy|
 |Chicken-Dinner|[Win a CTF as part of a team](https://www.reddit.com/r/netsec/comments/1k1oh4/we_are_the_plaid_parliament_of_pwning_ask_us/)|@Nobody|
 |One-Man-Army|[Win a CTF All By Yourself!](https://trailofbits.github.io/ctf/)|@Nobody|
 #### Knowledge
 |Badge|Task|Holders|
 |--|--|--|
-|Hello My Name Is|[Give 1 Educational Presentation](https://www.wikihow.com/Give-a-Presentation)|@Nobody|
-|Presenting|[Give 5 Educational Presentations in 1 semester](https://hbr.org/2013/06/how-to-give-a-killer-presentation)|@Nobody|
-|Club Owner|[Give 15 Educational Presentations in 1 semester](https://www.entrepreneur.com/article/274646)|@Nobody|
+|Hello My Name Is|[Give 1 Educational Presentation](https://www.wikihow.com/Give-a-Presentation)|@bugg,@scrypy|
+|Presenting|[Give 5 Educational Presentations in 1 semester](https://hbr.org/2013/06/how-to-give-a-killer-presentation)|@bugg|
+|Club Owner|[Give 15 Educational Presentations in 1 semester](https://www.entrepreneur.com/article/274646)|@bugg|
