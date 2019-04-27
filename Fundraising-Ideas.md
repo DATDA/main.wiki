@@ -4,7 +4,7 @@ This grand list encompasses all past, present, and future ideas related to fundr
 | Idea | Outcome | Worthwhile | Status | Est. Returns | Comments |
 |-|-|-|-|-|-|
 |Bake Sale|Success|Yes|Present|$50-100/mo|Bread is the most cost-effective by far. Needs more marketing to be more effective.|
-|Restaurant Fundraising|Present| Yes |Present|?|For SP19 we used Niko Sushi through GroupRaise|
+|Restaurant Fundraising|Present| Yes |Present|15% of every meal|For SP19 we used Niko Sushi through GroupRaise|
 |Podcast|-|-|Future|$0-100/mo|There appeared interest in doing one and it appears reasonable|
 |GoFundMe|Failure|No|Past|$15|We tried this as another way donors could fund us for DEF CON, however we didn't really use it|
 |Patreon|Pending|-|Present|$1-20/mo|Still in the process of setting it up|
