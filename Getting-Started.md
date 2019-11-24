@@ -13,18 +13,18 @@ the entire spectrum of the field so that you may effectively combat cybercrime.
 
 So, without further ado, I prezent to you a list of topics/walkthroughs to get your feet wet.
 
-* [Things to Know Before](#before)
+* [Things to Know Before](#things-to-know-before)
 * [Linux Basics](#linux)
-* [Home Network](#home-net)
-* [Command Line](#commandline)
-* [Network Forensics](#networking)
+* [Home Network](#home-network)
+* [Command Line](#command-line)
+* [Network Forensics](#network-forensics)
 * [Wireless](#wireless)
-* [OSINT](#osint)
-* [Websites](#websites)
+* [OSINT](#osint---open-source-intelligence)
+* [Websites](#web-technologies)
 * [Databases](#databases)
+* [Reversing](#reverse-engineering)
 * [Cryptography](#crypto)
-* [Reversing](#reversing)
-* [Wargames & Capture the Flag](#wargames)
+* [Wargames & Capture the Flag](#wargames--capture-the-flag)
 
 <p id="before"></p>
 
