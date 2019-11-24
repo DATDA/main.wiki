@@ -24,6 +24,7 @@ So, without further ado, I prezent to you a list of topics/walkthroughs to get y
 * [Databases](#databases)
 * [Cryptography](#crypto)
 * [Reversing](#reversing)
+* [Wargames & Capture the Flag](#wargames)
 
 <p id="before"></p>
 
@@ -93,6 +94,7 @@ The best way to practice these skills is by actually setting up and configuring 
 # OSINT - Open Source Intelligence  
 **Overview:** - Using freely available sources of knowledge/information to gather details about a target.  
 **Search Terms:** Google dorks(trust me, its a thing), Maltego,  
+- [Vortimo](http://vortimo.com/beta3/) - Automated OSINT collection tool
 
 <p id="websites"></p>
 
@@ -117,15 +119,27 @@ The best way to practice these skills is by actually setting up and configuring 
 # Reverse Engineering
 **Overview:** - The goal of this section is to turn machine code back into a human readable format. Learn how to determine the contents of compiled and obfuscated programs.  
 **Search Terms:** Decompiling, IDA Pro, HexRays, obfuscation, RE
-* [Introductory Reversing course](https://sites.google.com/secured.org/malwareunicorn/reverse-engineering/re101) from Malware Unicorn.
-* [Beginning Reversing Videos](https://www.youtube.com/channel/UCLDnEn-TxejaDB8qm2AUhHQ) from MalwareTech.
-* [Malware Analysis for Hedgehogs](https://www.youtube.com/channel/UCVFXrUwuWxNlm6UNZtBLJ-A)
-* [Create a Windows VM for malware research](https://zeltser.com/free-malware-analysis-windows-vm/)
-* [Setup FLARE VM tools](https://github.com/fireeye/flare-vm) - useful PowerShell script to auto install a lot of common RE tools.
-* The NSA recently released a new tool aimed at providing an open source competitor to [IDA Pro](https://www.hex-rays.com/products/ida/), called [Ghidra](https://github.com/NationalSecurityAgency/ghidra). Follow [this link](http://ghidra.re/online-courses/) for tutorials provided by the developers. 
+- [Introductory Reversing course](https://sites.google.com/secured.org/malwareunicorn/reverse-engineering/re101) from Malware Unicorn.
+- [Beginning Reversing Videos](https://www.youtube.com/channel/UCLDnEn-TxejaDB8qm2AUhHQ) from MalwareTech.
+- [Malware Analysis for Hedgehogs](https://www.youtube.com/channel/UCVFXrUwuWxNlm6UNZtBLJ-A)
+- [Create a Windows VM for malware research](https://zeltser.com/free-malware-analysis-windows-vm/)
+- [Setup FLARE VM tools](https://github.com/fireeye/flare-vm) - useful PowerShell script to auto install a lot of common RE tools.
+- The NSA recently released a new tool aimed at providing an open source competitor to [IDA Pro](https://www.hex-rays.com/products/ida/), called [Ghidra](https://github.com/NationalSecurityAgency/ghidra). Follow [this link](http://ghidra.re/online-courses/) for tutorials provided by the developers. 
+- [Awesome Reverse Engineering](https://github.com/wtsxDev/reverse-engineering) resources list
+- [Cuckoo Sandbox](https://cuckoosandbox.org/) - automated malware analysis tool
 
 <p id="crypto"></p>
 
 # Crypto
 **Overview:** - Using fancy maths we are able to convert normal plain text into incomprehensible garbage that nobody can read unless they have the secret key. Learn basic hashing and encryption techniques. Check out our [crypto directory](https://github.com/DATDA/main/tree/master/crypto) for scripts and files from our past presentations and activities.
 **Search Terms:** hashing, SHA256, DES, base64, elliptic curves(possibly backdoored)
+
+<p id="wargames"></p>
+
+# Wargames & Capture the Flag
+**Overview:** - There are many services online that provide game-style lessons for learning security concepts.
+**Search Terms:** wargames, ctf
+- [SmashTheStack](http://smashthestack.org/) - Wargaming network
+- [OverTheWire](https://overthewire.org/wargames/) - Wargaming network
+- [CTFTime](https://ctftime.org) - Capture The Flag events page, view almost all available capture the flag events
+- [National Cyber League)[https://www.nationalcyberleague.org] - Capture the Flag contest held by CEDAR every semester
