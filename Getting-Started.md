@@ -127,6 +127,7 @@ The best way to practice these skills is by actually setting up and configuring 
 - The NSA recently released a new tool aimed at providing an open source competitor to [IDA Pro](https://www.hex-rays.com/products/ida/), called [Ghidra](https://github.com/NationalSecurityAgency/ghidra). Follow [this link](http://ghidra.re/online-courses/) for tutorials provided by the developers. 
 - [Awesome Reverse Engineering](https://github.com/wtsxDev/reverse-engineering) resources list
 - [Cuckoo Sandbox](https://cuckoosandbox.org/) - automated malware analysis tool
+- [ARM Assembly and Exploitation](https://azeria-labs.com/) - website containing tutorials and slides from previous workshops held by Azeria Labs.
 
 <p id="crypto"></p>
 
