@@ -95,6 +95,7 @@ The best way to practice these skills is by actually setting up and configuring 
 **Overview:** - Using freely available sources of knowledge/information to gather details about a target.  
 **Search Terms:** Google dorks(trust me, its a thing), Maltego,  
 - [Vortimo](http://vortimo.com/beta3/) - Automated OSINT collection tool
+- [Automating OSINT](http://automatingosint.com/blog/) - blog about automating OSINT techniques
 
 <p id="websites"></p>
 
