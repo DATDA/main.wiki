@@ -147,3 +147,4 @@ The best way to practice these skills is by actually setting up and configuring 
 - [CTFTime](https://ctftime.org) - Capture The Flag events page, view almost all available capture the flag events
 - [National Cyber League](https://www.nationalcyberleague.org) - Capture the Flag contest held by CEDAR every semester
 - [24/7 CTF](https://247ctf.com/) - Never ending CTF that allows you to practice solving challenges at your own pace. (thnx Mr. Peace for this link)
+- [Embedded Security CTF](https://microcorruption.com/hall_of_fame) - CTF Focused on reversing firmware and hardware hacking
