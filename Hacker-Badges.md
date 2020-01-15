@@ -37,8 +37,8 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### OSINT
 |Badge|Task|Holders|
 |--|--|--|
-|Stalker|[Find a relative's address listed publicly online](https://github.com/DATDA/main/blob/master/presentations/osint.pdf)|@bugg|
-|Call me maybe|[Find a relative's phone number listed publicly online](https://github.com/DATDA/main/blob/master/presentations/osint.pdf)|@bugg|
+|Stalker|[Find a relative's address listed publicly online](https://github.com/DATDA/main/blob/master/presentations/osint.pdf)|@bugg,@scrypy|
+|Call me maybe|[Find a relative's phone number listed publicly online](https://github.com/DATDA/main/blob/master/presentations/osint.pdf)|@bugg,@scrypy|
 #### Forensics
 |Badge|Task|Holders|
 |--|--|--|
@@ -54,18 +54,19 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### Hardware
 |Badge|Task|Holders|
 |--|--|--|
-|Soldering|[Solder something](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all)|@Nobody|
+|Soldering|[Solder something](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all)|@scrypy|
+|Extraction | Extract firmware from a chip | @Nobody |
 #### Net
 |Badge|Task|Holders|
 |--|--|--|
 |Secure?|[Brute force an ssh login over the network](https://github.com/DATDA/main/blob/master/presentations/hydra.pdf)|@bugg|
-|Forms|[Brute force an HTML forms login over the network](https://github.com/DATDA/main/blob/master/presentations/hydra_forms.pdf)|@bugg|
+|Forms|[Brute force an HTML forms login over the network](https://github.com/DATDA/main/blob/master/presentations/hydra_forms.pdf)|@bugg,@scrypy|
 |A/S/L?|[Setup a 'chat server' using Netcat](https://github.com/DATDA/main/blob/master/networking/chat.sh) |@bugg|
 #### Web
 |Badge|Task|Holders|
 |--|--|--|
-|Move-Ze-Needle|[Exploit a SQL injection vulnerability](https://www.acunetix.com/blog/articles/exploiting-sql-injection-example/)|@Nobody|
-|XSS|[Exploit a Cross-Site-Scripting vulnerability](https://labs.detectify.com/2012/11/07/how-to-exploit-an-xss/)|@Nobody|
+|Move-Ze-Needle|[Exploit a SQL injection vulnerability](https://www.acunetix.com/blog/articles/exploiting-sql-injection-example/)|@scrypy|
+|XSS|[Exploit a Cross-Site-Scripting vulnerability](https://labs.detectify.com/2012/11/07/how-to-exploit-an-xss/)|@scrypy|
 #### Shell
 |Badge|Task|Holders|
 |--|--|--|
@@ -75,8 +76,8 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### Lock Picking
 |Badge|Task|Holders|
 |--|--|--|
-|Master|[Pick a MasterLock](https://www.wikihow.com/Pick-a-Master-Padlock)|@Nobody|
-|Kwikset|[Pick a Kwikset](https://boingboing.net/2013/08/04/attacking-the-popular-kwikset.html)|@Nobody|
+|Master|[Pick a MasterLock](https://www.wikihow.com/Pick-a-Master-Padlock)|@scrypy|
+|Kwikset|[Pick a Kwikset](https://boingboing.net/2013/08/04/attacking-the-popular-kwikset.html)|@scrypy|
 |Tubular|[Pick a tubular lock](https://www.wikihow.com/Pick-a-Tubular-Lock)|@Nobody|
 |TSA|[Pick a 'TSA-Approved' lock](https://lock-picking.wonderhowto.com/how-to/is-why-your-tsa-approved-luggage-locks-are-useless-0164446/)|@scrypy|
 |Combo # 5|[Pick a single-dial combination lock](https://www.instructables.com/id/Cracking-Single-Dial-Combination-Locks/)|@Nobody|
@@ -85,7 +86,7 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 #### Social Engineering
 |Badge|Task|Holders|
 |--|--|--|
-|Tailgater|[Tailgate into a building you don't have access to](https://blog.mailfence.com/what-is-tailgating/)|@Nobody|
+|Tailgater|[Tailgate into a building you don't have access to](https://blog.mailfence.com/what-is-tailgating/)|@scrypy|
 |Phishing|[Phish a target and get some creds](https://www.pentestgeek.com/phishing/how-do-i-phish-advanced-email-phishing-tactics)|@Nobody|
 |V-realy?|[Vish a target and get some creds](https://blog.raxis.com/2018/04/04/phishing-part-2-calls/)|@Nobody|
 |Actor|[Use impersonation to gain access to somewhere you don't have access to](https://www.social-engineer.org/framework/attack-vectors/impersonation/)|@Nobody|
@@ -101,5 +102,5 @@ Our badge system is meant to encourage members to 'Level-up' their skills in man
 |Badge|Task|Holders|
 |--|--|--|
 |Hello My Name Is|[Give 1 Educational Presentation](https://www.wikihow.com/Give-a-Presentation)|@bugg,@scrypy|
-|Presenting|[Give 5 Educational Presentations in 1 semester](https://hbr.org/2013/06/how-to-give-a-killer-presentation)|@bugg|
-|Club Owner|[Give 15 Educational Presentations in 1 semester](https://www.entrepreneur.com/article/274646)|@bugg|
+|Presenting|[Give 5 Educational Presentations in 1 semester](https://hbr.org/2013/06/how-to-give-a-killer-presentation)|@bugg,@scrypy|
+|Club Owner|[Give 15 Educational Presentations in 1 semester](https://www.entrepreneur.com/article/274646)|@bugg,@scrypy|
