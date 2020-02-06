@@ -43,3 +43,9 @@ This is how we generate most of the content for our meetings so if you think tha
 
 ## CTF Writeups
 * [picoCTF](https://github.com/DATDA/main/blob/master/presentations/picoCTF.pdf)
+
+## Kali Roulette
+* Coming soon 
+
+## Secure Coding 
+* OWASP Intro & Secure Web Practices
