@@ -6,7 +6,7 @@ On this page we outline a few of the tools we commonly use for each of the commo
 
 ## Cryptography
 
-- Something
+- Digital Invisible Ink Toolkit (for stego)
 
 ## Password Cracking
 
@@ -17,6 +17,7 @@ On this page we outline a few of the tools we commonly use for each of the commo
 
 - Python
 - bash (cat, grep, uniq, sort)
+- Security Onion
 
 ## Network Traffic Analysis
 
