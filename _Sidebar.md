@@ -7,6 +7,9 @@
   * [Getting the right connections](https://github.com/DATDA/main/wiki/Getting-the-right-connections)
   * [Getting the right targetz](https://github.com/DATDA/main/wiki/Getting-the-right-targets)
 
+## [Competitions](https://github.com/DATDA/main/wiki/Competitions)
+  * [Tools by Category](https://github.com/DATDA/main/wiki/ctf_tools)
+
 ## [Presentations](https://github.com/DATDA/main/wiki/Presentations)
   * [DOS](./DOS)
   * [Radio Star](./Radio%20Star)
