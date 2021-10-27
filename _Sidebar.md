@@ -9,7 +9,7 @@
 
 ## [Competitions](https://github.com/DATDA/main/wiki/Competitions)
   * [Tools by Category](https://github.com/DATDA/main/wiki/ctf_tools)
-  * [Problem WriteUps](https://github.com/DATDA/main/wiki/writeup_index)
+  * [Problem WriteUps](https://github.com/DATDA/main/wiki/Presentations#ctf-writeups)
 
 ## [Presentations](https://github.com/DATDA/main/wiki/Presentations)
   * [DOS](./DOS)
